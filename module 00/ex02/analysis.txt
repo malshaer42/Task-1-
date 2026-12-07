@@ -1,0 +1,29 @@
+1. NOTICE PERIOD IN THE LEASE
+
+The lease requires the tenant to give THREE (3) MONTHS' notice.
+This is stated in Article 6.1 of the lease.
+
+2. REDUCED NOTICE PERIOD
+
+- Possible: yes
+- Reason(s): The rented flat is in Light City (Ursa Minor Beta), which is listed as a high-demand rental area in the Appendix to the Housing Code. Article L-213(1) therefore allows the tenant to give one month's notice.
+- Article(s) of the Housing Code: Article L-213(1). The tenant must state the reason in the notice letter and provide proof when sending it. The Appendix listing Light City supports this reason.
+
+3. EARLIEST DEPARTURE
+
+- Letter sent: today (7 December 2026)
+- Estimated receipt by the landlord: in 3 days (10 December 2026), assuming normal recorded-delivery timing
+- Earliest possible departure: 10 January 2027, one calendar month after the estimated receipt date
+- Compatible with the move in 5 weeks: yes
+- Explanation: Under Article L-214, the notice period starts when the landlord receives the letter, not when it is sent. If the landlord receives it on 10 December 2026, the one-month notice period ends on 10 January 2027. Five weeks from 7 December 2026 is 11 January 2027, so the departure date is compatible with the planned move, provided the letter is received within the estimated time. Under Article L-215, rent and charges are owed only for the notice period, unless a new tenant occupies the home earlier with the landlord's agreement.
+
+4. FORBIDDEN CLAUSES
+
+| Lease clause (article) | What it says | Housing Code article that forbids it |
+|------------------------|--------------|--------------------------------------|
+| Article 4.1 | The tenant must pay rent exclusively by direct debit. | Article L-220(a) |
+| Article 4.2 | Late payment automatically results in a penalty of 10% of the rent for each week of delay. | Article L-220(b) |
+| Article 7.3 | The tenant must insure the home exclusively with VOGON INSURANCE, the landlord's chosen partner. | Article L-220(d) |
+| Article 7.5 | Keeping any pet whatsoever in the home is strictly forbidden. | Article L-220(c) |
+
+These clauses are deemed unwritten and have no effect. The rest of the lease continues to apply, under Article L-220. The lease's inventory section does not say that the tenant must pay for the inventory, so it is not identified here as a forbidden clause under Article L-220(e).
